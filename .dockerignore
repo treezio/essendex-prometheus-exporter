@@ -1,0 +1,5 @@
+essendex-exporter
+*.exe
+.git
+.gitignore
+README.md

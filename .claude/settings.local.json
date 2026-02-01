@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:status.esendex.com)",
+      "Bash(go mod init:*)"
+    ]
+  }
+}
